@@ -1,0 +1,543 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo.webp",
+      "logoAlt": "HopeAid Foundation — Bringing Hope to Underprivileged Lives",
+      "ctaLabel": "Donate Now",
+      "ctaHref": "/#contact",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/#hero"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-causes",
+          "label": "Our Causes",
+          "href": "/#causes"
+        },
+        {
+          "id": "fl-approach",
+          "label": "Why Choose Us",
+          "href": "/#approach"
+        },
+        {
+          "id": "fl-gallery",
+          "label": "Gallery",
+          "href": "/#gallery"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faq",
+          "label": "FAQ",
+          "href": "/#faq"
+        }
+      ],
+      "phoneLabel": "Toll free customer care",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "emailLabel": "Need live support?",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "followUsLabel": "Follow On",
+      "socialLinks": [
+        {
+          "id": "f-social-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "f-social-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "f-social-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "f-social-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ],
+      "addressTitle": "Our Location",
+      "address": "123 Main St, New York, NY, USA",
+      "copyrightPrefix": "© 2026",
+      "copyrightBrand": "HopeAid Foundation.",
+      "copyrightSuffix": "All Rights Reserved.",
+      "poweredByPrefix": "| Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "Ngo": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "NgoHeader2": {
+              "logo": "/main logo/header logo.webp",
+              "logoAlt": "HopeAid Foundation",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/#hero"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-causes",
+                  "label": "Our Causes",
+                  "href": "/#causes"
+                },
+                {
+                  "id": "nav-approach",
+                  "label": "Our Approach",
+                  "href": "/#approach"
+                },
+                {
+                  "id": "nav-gallery",
+                  "label": "Gallery",
+                  "href": "/#gallery"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "FAQ",
+                  "href": "/#faq"
+                }
+              ],
+              "donateLabel": "Donate Now",
+              "donateHref": "/#contact",
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "NgoHero2": {
+              "badgeText": "Est. 2015",
+              "titleLine1": "Bringing Hope to",
+              "titleAccent": "Underprivileged",
+              "titleSuffix": "Lives.",
+              "description": "We work on the ground to provide education, healthcare, and sustainable support for communities striving for a better tomorrow.",
+              "images": [
+                {
+                  "id": "hero-img-1",
+                  "image": "/ngo/hero/hero-children-learning-01.jpg",
+                  "imageAlt": "Children smiling and learning together at a community school"
+                },
+                {
+                  "id": "hero-img-2",
+                  "image": "/ngo/hero/hero-community-group-02.jpg",
+                  "imageAlt": "Primary school students participating in community activities"
+                },
+                {
+                  "id": "hero-img-3",
+                  "image": "/ngo/hero/hero-young-girls-03.jpg",
+                  "imageAlt": "Children enjoying after-school play and learning programs"
+                },
+                {
+                  "id": "hero-img-4",
+                  "image": "/ngo/hero/hero-smiling-boy-04.jpg",
+                  "imageAlt": "Smiling children supported by HopeAid Foundation outreach"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "NgoAboutUs2": {
+              "eyebrow": "About Us",
+              "titleLine1": "Dedicated to Uplifting",
+              "titleAccent": "Underprivileged Lives",
+              "description": "At HopeAid Foundation, we believe every individual deserves dignity, opportunity, and hope. Through grassroots partnerships, we deliver education, medical care, clean water, and livelihood programs that empower families to thrive.",
+              "leftImage": "/ngo/about/about-portrait-left-01.jpg",
+              "leftImageAlt": "Smiling young girl supported by HopeAid community programs",
+              "rightImage": "/ngo/about/about-children-window-02.jpg",
+              "rightImageAlt": "Children smiling together in a local community school",
+              "storyImage": "/ngo/about/about-story-video-03.jpg",
+              "storyImageAlt": "Children playing outdoor sports through youth outreach",
+              "quoteText": "With every shared resource and every open hand, we help build resilient communities where hope grows stronger."
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "NgoServices2": {
+              "eyebrow": "Our Causes",
+              "titleLine1": "TRUSTING PEOPLE, SERVING",
+              "titleLine2Prefix": "COMMUNITIES,",
+              "titleAccent": "SPREADING HOPE",
+              "items": [
+                {
+                  "id": "cause-community",
+                  "icon": "community",
+                  "title": "Community Support",
+                  "description": "Providing daily nutrition, clean water access, and emergency relief to vulnerable families.",
+                  "image": "/ngo/causes/cause-community-support-01.jpg",
+                  "imageAlt": "Volunteers distributing food and essential supplies to community members"
+                },
+                {
+                  "id": "cause-education",
+                  "icon": "education",
+                  "title": "Education for All",
+                  "description": "Equipping rural schools with books, scholarships, and dedicated teachers for every child.",
+                  "image": "/ngo/causes/cause-education-all-02.jpg",
+                  "imageAlt": "Students learning in a bright community classroom"
+                },
+                {
+                  "id": "cause-healthcare",
+                  "icon": "healthcare",
+                  "title": "Healthcare Access",
+                  "description": "Delivering mobile medical clinics, maternal care, and preventative checkups to remote areas.",
+                  "image": "/ngo/causes/cause-healthcare-access-03.jpg",
+                  "imageAlt": "Medical professional caring for a child at a community health clinic"
+                },
+                {
+                  "id": "cause-environment",
+                  "icon": "environment",
+                  "title": "Environment & Sustainability",
+                  "description": "Leading reforestation drives, solar water pumps, and climate-resilient farming training.",
+                  "image": "/ngo/causes/cause-environment-04.jpg",
+                  "imageAlt": "Child planting a young tree seedling in fertile soil"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "NgoWhyChooseUs2": {
+              "eyebrow": "Why Choose Us",
+              "titleLine1": "Dedicated to Creating",
+              "titleLine2Prefix": "Lasting,",
+              "titleAccent": "Positive Change",
+              "description": "We partner directly with local leaders and families to ensure every initiative is culturally respectful, measurable, and sustainable for generations to come.",
+              "leftImage": "/ngo/approach/approach-smiling-boy-01.jpg",
+              "leftImageAlt": "Smiling schoolboy participating in local education programs",
+              "rightImage": "/ngo/approach/approach-smiling-girl-02.jpg",
+              "rightImageAlt": "Happy young girl smiling outdoors in her community",
+              "items": [
+                {
+                  "id": "approach-people",
+                  "icon": "people",
+                  "variant": "primary",
+                  "title": "People-Centered",
+                  "description": "Every program is co-designed with local communities so solutions address real needs with dignity."
+                },
+                {
+                  "id": "approach-transparent",
+                  "icon": "transparent",
+                  "variant": "accent",
+                  "title": "Transparent & Trustworthy",
+                  "description": "We publish clear impact reports and ensure donor contributions directly reach those in need."
+                }
+              ]
+            }
+          }
+        },
+        "CtaBanner": {
+          "variants": {
+            "NgoCtaBanner2": {
+              "leftSubtitle": "Have Questions or Need Support?",
+              "leftTitlePrefix": "Contact Us",
+              "leftTitleAccent": "Today!",
+              "leftCtaLabel": "Contact Us",
+              "leftCtaHref": "/#contact",
+              "rightSubtitle": "Be a Part of the Change",
+              "rightTitlePrefix": "Make a Donation",
+              "rightTitleAccent": "Today!",
+              "rightCtaLabel": "Donate Now",
+              "rightCtaHref": "/#contact"
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "NgoGallery2": {
+              "eyebrow": "Our Gallery",
+              "titlePrefix": "Moments of Our",
+              "titleAccent": "Impact",
+              "description": "Glimpses of real transformation, shared smiles, and community resilience from our field programs.",
+              "items": [
+                {
+                  "id": "gal-1",
+                  "image": "/ngo/gallery/gallery-impact-01.jpg",
+                  "imageAlt": "Children smiling at a rural school supported by HopeAid",
+                  "span": "square"
+                },
+                {
+                  "id": "gal-2",
+                  "image": "/ngo/gallery/gallery-impact-02.jpg",
+                  "imageAlt": "Group of happy students together during school hours",
+                  "span": "feature"
+                },
+                {
+                  "id": "gal-3",
+                  "image": "/ngo/gallery/gallery-impact-03.jpg",
+                  "imageAlt": "Healthcare volunteer providing checkups for local children",
+                  "span": "square"
+                },
+                {
+                  "id": "gal-4",
+                  "image": "/ngo/gallery/gallery-impact-04.jpg",
+                  "imageAlt": "Hands nurturing a young seedling for community reforestation",
+                  "span": "square"
+                },
+                {
+                  "id": "gal-5",
+                  "image": "/ngo/gallery/gallery-impact-05.jpg",
+                  "imageAlt": "Child watering newly planted saplings in a community garden",
+                  "span": "tall"
+                },
+                {
+                  "id": "gal-6",
+                  "image": "/ngo/gallery/gallery-impact-06.jpg",
+                  "imageAlt": "Friends smiling and supporting each other at school",
+                  "span": "square"
+                },
+                {
+                  "id": "gal-7",
+                  "image": "/ngo/gallery/gallery-impact-07.jpg",
+                  "imageAlt": "Volunteer delivering nutrition supplies to community elders",
+                  "span": "feature"
+                },
+                {
+                  "id": "gal-8",
+                  "image": "/ngo/gallery/gallery-impact-08.jpg",
+                  "imageAlt": "Children standing together at sunset in community outreach",
+                  "span": "wide"
+                },
+                {
+                  "id": "gal-9",
+                  "image": "/ngo/gallery/gallery-impact-09.jpg",
+                  "imageAlt": "Child enjoying clean drinking water from a newly installed tap",
+                  "span": "square"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "NgoTestimonials2": {
+              "eyebrow": "Testimonials",
+              "titleLine1": "Real Stories from",
+              "titleLine2Prefix": "Our",
+              "titleAccent": "Supporters",
+              "description": "Hear from donors, volunteers, and community partners who walk alongside us to create lasting change.",
+              "ctaLabel": "View All Testimonials",
+              "ctaHref": "/#contact",
+              "items": [
+                {
+                  "id": "test-amara",
+                  "name": "Amara Okafor",
+                  "role": "Monthly Donor",
+                  "quote": "Partnering with HopeAid Foundation has been deeply rewarding. Seeing regular updates from the classrooms and clinics my contributions support gives me complete confidence in their mission.",
+                  "rating": 5,
+                  "avatar": "/ngo/testimonials/donor-amara-01.jpg",
+                  "avatarAlt": "Portrait of Amara Okafor, Monthly Donor"
+                },
+                {
+                  "id": "test-david",
+                  "name": "David Mensah",
+                  "role": "Field Volunteer",
+                  "quote": "Working alongside local teachers and healthcare teams showed me how thoughtful and community-driven HopeAid truly is. Every project is built to last.",
+                  "rating": 5,
+                  "avatar": "/ngo/testimonials/donor-david-02.jpg",
+                  "avatarAlt": "Portrait of David Mensah, Field Volunteer"
+                },
+                {
+                  "id": "test-priya",
+                  "name": "Priya Nair",
+                  "role": "Community Partner",
+                  "quote": "Their transparency and dedication to clean water and girls' education have transformed our partner villages. Families now look forward with genuine hope.",
+                  "rating": 5,
+                  "avatar": "/ngo/testimonials/donor-priya-03.jpg",
+                  "avatarAlt": "Portrait of Priya Nair, Community Partner"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "NgoFaq2": {
+              "eyebrow": "FAQs",
+              "titlePrefix": "Frequently Asked",
+              "titleAccent": "Questions",
+              "description": "Find quick answers about how we allocate donations, organize volunteer programs, and measure impact.",
+              "image": "/ngo/faq/faq-mother-child-01.jpg",
+              "imageAlt": "Mother holding her smiling child in a supported community",
+              "cardBadge": "Have any question?",
+              "cardEmailLabel": "Mail :",
+              "cardEmail": "info@xyz.com",
+              "cardTitlePrefix": "Get the",
+              "cardTitleAccent": "Answer",
+              "cardTitleSuffix": "Now",
+              "cardDescription": "Join us in our mission to uplift lives, foster hope in our community, and create lasting change.",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What are the benefits of donating monthly?",
+                  "answer": "Monthly donations provide steady, predictable funding that allows us to plan long-term school meals, teacher salaries, and mobile clinic schedules without interruption."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "Can I sponsor a specific program?",
+                  "answer": "Yes! You can direct your contribution toward Education for All, Healthcare Access, Community Support, or Environmental Sustainability initiatives."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "What types of volunteer opportunities are available?",
+                  "answer": "We welcome both remote skill-based volunteers (mentoring, fundraising, communications) and on-site medical, teaching, and logistics volunteers."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "How is my donation used?",
+                  "answer": "Over 88% of every dollar goes directly to field programs—funding supplies, clean water infrastructure, and local staff—with full annual transparency reports."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "NgoContact2": {
+              "eyebrow": "Contact Us",
+              "titlePrefix": "Get in Touch",
+              "titleAccent": "With Us",
+              "description": "Have a question about donations, partnerships, or volunteering? Reach out and our team will respond promptly.",
+              "image": "/ngo/contact/contact-children-hug-01.jpg",
+              "imageAlt": "Two happy children smiling together at a community center",
+              "phoneLabel": "Phone",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "addressLabel": "Location",
+              "address": "123 Main St, New York, NY, USA",
+              "followUsLabel": "Follow Us:",
+              "socialLinks": [
+                {
+                  "id": "c-social-fb",
+                  "platform": "facebook",
+                  "label": "Facebook",
+                  "href": "https://facebook.com"
+                },
+                {
+                  "id": "c-social-ig",
+                  "platform": "instagram",
+                  "label": "Instagram",
+                  "href": "https://instagram.com"
+                },
+                {
+                  "id": "c-social-yt",
+                  "platform": "youtube",
+                  "label": "YouTube",
+                  "href": "https://youtube.com"
+                },
+                {
+                  "id": "c-social-li",
+                  "platform": "linkedin",
+                  "label": "LinkedIn",
+                  "href": "https://linkedin.com"
+                }
+              ],
+              "formTitle": "Send Us a Message",
+              "fullNameLabel": "Full Name *",
+              "fullNamePlaceholder": "Enter your full name",
+              "emailFieldLabel": "Email *",
+              "emailPlaceholder": "Enter your email address",
+              "phoneFieldLabel": "Phone",
+              "phonePlaceholder": "Enter your phone number",
+              "subjectLabel": "Subject *",
+              "subjectPlaceholder": "Donation, Volunteering, or Inquiry",
+              "messageLabel": "Message *",
+              "messagePlaceholder": "Tell us how you would like to help or connect...",
+              "submitLabel": "Send Message",
+              "successTitle": "Thank You for Reaching Out!",
+              "successMessage": "Your message has been received. Our HopeAid Foundation team will get back to you within 24 hours."
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "NgoHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "NgoAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "NgoServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "NgoWhyChooseUs2"
+        },
+        {
+          "key": "CtaBanner",
+          "component": "NgoCtaBanner2"
+        },
+        {
+          "key": "Gallery",
+          "component": "NgoGallery2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "NgoTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "NgoFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "NgoContact2"
+        }
+      ]
+    }
+  }
+}
